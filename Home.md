@@ -20,18 +20,23 @@ print(type(number2))
 
 
 if(sign == '+'):
+
      calc = int(number) + int(number2)
 
 if(sign == '-'):
+
      calc = int(number) - int(number2)
 
 
 if(sign == '*'):
+
      calc = int(number) * int(number2)
 
 if(sign == '/'):
+
      calc = int(number) / int(number2)
 
 
 print(number + sign + number2)
+
 print(calc)
